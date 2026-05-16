@@ -1,4 +1,4 @@
-### Arduino PinOUT
+### ESP8266 Pinout
 
 * RGB LED:
   * Anode: 3.3V
