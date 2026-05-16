@@ -1,0 +1,14 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  margin-top: 50px;
+}
+
+table {
+  text-align: center;
+}
+
+input {
+  width: 200px;
+  margin: 10px;
+}
